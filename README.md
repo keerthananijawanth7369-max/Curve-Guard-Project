@@ -129,7 +129,7 @@ Data from the Ministry of Road Transport and Highways (MoRTH), *Road Accidents i
 
 ## 🔗 Links
 
-- Idea submission (PDF): https://drive.google.com/file/d/1PEvPHuFORm0d_wGxQY9Djl1oEnQgXh6m/view?usp=drivesdk
+- Idea submission (PDF): https://drive.google.com/file/d/1ikvW_9zLUTMbwcamvFmVLwgf7Hn9DfnC/view?usp=drive_link
 
 ## 📚 Sources
 
