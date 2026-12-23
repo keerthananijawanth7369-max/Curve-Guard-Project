@@ -85,12 +85,14 @@ Data from the Ministry of Road Transport and Highways (MoRTH), *Road Accidents i
 
 | Component | Approx. cost |
 |---|---|
-| ESP32 30-pin CP2102 dev board (Wi-Fi + Bluetooth) | ~₹375 |
-| Hi-Link HLK-LD2450 24 GHz radar (or LD2410) | ~₹839 |
-| 0.96" I2C OLED display module | ~₹195 |
-| 4-bit WS2812B 5050 RGB LED module (or 8-LED stick) | ~₹44 |
-| Weather-resistant housing + power adapter | ~₹500–1,000 |
-| **Total prototype hardware (incl. buzzer / LEDs)** | **~₹2,000–3,500** |
+| ESP32 30-pin CP2102 dev board (Wi-Fi + Bluetooth) | ~₹575 |
+| Hi-Link HLK-LD2450 24 GHz radar (or LD2410) | ~₹979 |
+| 0.96" I2C OLED display module | ~₹395 |
+| 8-bit WS2812B 5050 RGB LED module (or 8-LED stick) | ~₹154 |
+| Weather-resistant housing + power adapter | ~₹700–1,500 |
+| Additional wiring and other components | ~₹1200-1600 |
+| Active Buzzer | ~₹40 |
+| **Total prototype hardware (incl. buzzer / LEDs)** | **~₹4,043–5,243** |
 
 ### Pilot plan
 
